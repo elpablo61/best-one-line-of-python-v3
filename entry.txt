@@ -1,0 +1,1 @@
+print([n for n in range(1,10000)if n==sum(int(d)**len(str(n))for d in str(n))])
